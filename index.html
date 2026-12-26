@@ -229,6 +229,19 @@ html{scroll-behavior:smooth}
 .cmd-blur{position:absolute;z-index:0;pointer-events:none;filter:blur(9px)}
 
 /* ---------- Footer ---------- */
+
+/* ---------- Découvre aussi (liens pages) ---------- */
+.more-sec{background:var(--cream);padding:20px 24px 90px;font-family:"Poppins",system-ui,sans-serif}
+.more-inner{max-width:1180px;margin:0 auto}
+.more-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.more-card{display:block;border-radius:28px;padding:32px 28px 28px;text-decoration:none;box-shadow:0 14px 34px rgba(90,60,20,.10);transition:transform .3s ease}
+.more-card:hover{transform:translateY(-6px)}
+.more-card h3{color:#14433d;font-size:21px;line-height:1.3;margin-bottom:8px}
+.more-card p{color:#33524a;font-size:15px;line-height:1.6}
+.more-card .go{display:inline-block;margin-top:18px;background:#14433d;color:#fff;font-weight:700;font-size:14.5px;padding:10px 22px;border-radius:999px}
+footer .fnav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+footer .fnav a{background:#fff;color:#14433d;font-weight:700;font-size:14px;padding:10px 20px;border-radius:999px;text-decoration:none;box-shadow:0 6px 16px rgba(90,60,20,.08)}
+@media(max-width:900px){.more-grid{grid-template-columns:1fr}}
 footer{background:var(--cream);padding:14px 24px 46px;text-align:center;font-family:"Poppins",system-ui,sans-serif}
 footer .flogo{height:56px;width:auto;display:inline-block}
 footer p{margin:16px auto 0;font-size:14px;line-height:1.6;color:var(--body);max-width:760px}
@@ -474,6 +487,9 @@ footer p{margin:16px auto 0;font-size:14px;line-height:1.6;color:var(--body);max
     <a href="#gammes">Nos gammes</a>
     <a href="#pourquoi">Pourquoi Freshcup</a>
     <a href="#idees">Nos idées</a>
+    <a href="evenement.html">Événement</a>
+    <a href="abonnement.html">Abonnement</a>
+    <a href="partenaires.html">Partenaires</a>
     <a class="cmd" href="#commander">Commander</a>
   </nav>
   <a class="shop ts rise" href="https://ig.me/m/freshcup_morocco">COMMANDER</a>
@@ -739,9 +755,40 @@ footer p{margin:16px auto 0;font-size:14px;line-height:1.6;color:var(--body);max
   </div>
 </section>
 
+
+<!-- ================= DÉCOUVRE AUSSI ================= -->
+<section class="more-sec" id="decouvre">
+  <div class="more-inner">
+    <p class="kicker">Freshcup · Morocco in a Cup</p>
+    <h2 style="text-align:center;font-weight:700;font-size:clamp(32px,4.2vw,52px);color:#14433d;margin:14px 0 0">Découvre aussi</h2>
+    <div class="more-grid">
+      <a class="more-card" data-reveal style="--d:0s;background:#f9c29b" href="evenement.html">
+        <h3>Freshcup Expérience</h3>
+        <p>Viens goûter le Maroc dans un verre. Entrée gratuite sur inscription.</p>
+        <span class="go">Je m'inscris</span>
+      </a>
+      <a class="more-card" data-reveal style="--d:.1s;background:#b7de9b" href="abonnement.html">
+        <h3>Ton abonnement Freshcup</h3>
+        <p>Reçois tes jus Freshcup chaque semaine, sans y penser.</p>
+        <span class="go">Je m'abonne</span>
+      </a>
+      <a class="more-card" data-reveal style="--d:.2s;background:#fbe3a1" href="partenaires.html">
+        <h3>Deviens point de vente</h3>
+        <p>Propose à tes clients une boisson fraîche, pratique et marocaine.</p>
+        <span class="go">Nous contacter</span>
+      </a>
+    </div>
+  </div>
+</section>
+
 <!-- ================= FOOTER ================= -->
 <footer>
   <img class="flogo" data-img="logo" alt="Freshcup">
+  <nav class="fnav" aria-label="Nos pages">
+    <a href="evenement.html">Événement</a>
+    <a href="abonnement.html">Abonnement</a>
+    <a href="partenaires.html">Partenaires</a>
+  </nav>
   <p>© Freshcup 2026. Projet pédagogique : marque fictive créée dans le cadre du cours de marketing digital.</p>
 </footer>
 
